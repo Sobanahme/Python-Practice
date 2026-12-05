@@ -1,11 +1,11 @@
-import os
+#import os
 
 
 print("hello python")
 
 x = 10
 y = 20
-z = "X And Y Value Sum is ="
+z = "X And Y Value Sum is =" + x + y 
 print(z , type(x+y))
 
 x = "10"
@@ -51,7 +51,7 @@ print(type(int(y)))
 # age = input("Enter Your age")
 # print("Hello "+name+" Your age is "+str(age))
 
-os.system('cls')
+#os.system('cls')
 
 #    AGENTIC AI 
 #    0123456789
@@ -124,4 +124,4 @@ print(a == c) # ans = false
 print(a != c) # ans = true
 print(a != b) # ans = false
 
-os.system('cls')
+#os.system('cls')
